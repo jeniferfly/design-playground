@@ -113,7 +113,7 @@ Long-term knowledge system
 
 Production-ready tools and components
 
-📁 Design Portfolio
+📁 [Design Portfolio](https://creative-design-gallery.netlify.app/)
 
 Finished work and case studies
 
