@@ -118,7 +118,7 @@ Production-ready tools and components
 
 Finished work and case studies
 
-🧬 [Creative Studio](https://creative-studio-gallery.netlify.app/)
+🧬 [Creative Studio](https://creative-studio-gallery.netlify.app/) <br>
 🔗 [Digital Connections](https://connecting-ideas-gallery.netlify.app/)
 
 A collection of the work, ideas, and experiments
