@@ -113,9 +113,14 @@ Long-term knowledge system
 
 Production-ready tools and components
 
-📁 [Design Portfolio](https://creative-design-gallery.netlify.app/)
+📁 [Design Portfolio](https://creative-design-gallery.netlify.app/) <br>
+🧭 [Featured Case Studies](https://featured-case-studies.netlify.app/)
 
 Finished work and case studies
+
+🔗 [Digital Connections](YOUR-URL)
+
+A collection of the work, ideas, and experiments
 
 ---
 
