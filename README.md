@@ -105,11 +105,11 @@ Production
 
 # Related Projects
 
-🧠 ZenVault
+🧠 [ZenVault](https://zen-vault-workflow.netlify.app/)
 
 Long-term knowledge system
 
-🚀 JenOS Studio
+🚀 [JenOS Studio](https://jen-os-studio.netlify.app/)
 
 Production-ready tools and components
 
