@@ -111,7 +111,11 @@ Long-term knowledge system
 
 🚀 [JenOS Studio](https://jen-os-studio.netlify.app/)
 
-Production-ready tools and components
+Production-ready tools and components 
+
+⚙️ [AI Design Workflows](https://ai-design-workflows.netlify.app/)
+
+A repeatable creative process
 
 📁 [Design Portfolio](https://creative-design-gallery.netlify.app/) <br>
 🧭 [Featured Case Studies](https://featured-case-studies.netlify.app/)
