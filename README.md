@@ -119,7 +119,7 @@ A repeatable creative process
 
 🔷 [Brand Guidelines](https://personal-brand-guidelines.netlify.app/)
 
-Visual foundation for creative experiments and reusable digital experiences
+Visual foundation for creative experiments
 
 📁 [Design Portfolio](https://creative-design-gallery.netlify.app/) <br>
 🧭 [Featured Case Studies](https://featured-case-studies.netlify.app/)
