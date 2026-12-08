@@ -127,6 +127,7 @@ Visual foundation for creative experiments
 Finished work and case studies
 
 🧬 [Creative Studio](https://creative-studio-gallery.netlify.app/) <br>
+🌀 [Creative Adaptation System](https://repurpose-with-purpose.netlify.app/) <br>
 🔗 [Digital Connections](https://connecting-ideas-gallery.netlify.app/)
 
 A collection of the work, ideas, and experiments
