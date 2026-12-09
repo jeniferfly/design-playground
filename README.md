@@ -109,7 +109,7 @@ Production
 
 Long-term knowledge system
 
-🚀 [JenOS Studio](https://jen-os-studio.netlify.app/)
+✨[JenOS Studio](https://jen-os-studio.netlify.app/)
 
 Production-ready tools and components 
 
@@ -127,6 +127,7 @@ Visual foundation for creative experiments
 Finished work and case studies
 
 🧬 [Creative Studio](https://creative-studio-gallery.netlify.app/) <br>
+🚀 [Level Up System](https://discord-level-up.netlify.app/) <br>
 🌊 [Work in Sync System](https://work-in-sync.netlify.app/) <br>
 🌀 [Creative Adaptation System](https://repurpose-with-purpose.netlify.app/) <br>
 🔗 [Digital Connections](https://connecting-ideas-gallery.netlify.app/)
