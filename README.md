@@ -130,7 +130,8 @@ Finished work and case studies
 🚀 [Level Up System](https://discord-level-up.netlify.app/) <br>
 🌊 [Work in Sync System](https://work-in-sync.netlify.app/) <br>
 🌀 [Creative Adaptation System](https://repurpose-with-purpose.netlify.app/) <br>
-🔗 [Digital Connections](https://connecting-ideas-gallery.netlify.app/)
+🔗 [Digital Connections](https://connecting-ideas-gallery.netlify.app/) <br>
+🛍️ [Art of Possibility](https://art-of-possibility.netlify.app/)
 
 A collection of the work, ideas, and experiments
 
