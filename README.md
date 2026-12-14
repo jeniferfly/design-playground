@@ -129,9 +129,12 @@ Finished work and case studies
 🧬 [Creative Studio](https://creative-studio-gallery.netlify.app/) <br>
 🚀 [Level Up System](https://discord-level-up.netlify.app/) <br>
 🌊 [Work in Sync System](https://work-in-sync.netlify.app/) <br>
+🍿 [Cinematic First Impressions](https://cinematic-first-impression.netlify.app/)  <br>
 🌀 [Creative Adaptation System](https://repurpose-with-purpose.netlify.app/) <br>
+🍿 [Cinematic First Impressions](https://cinematic-first-impression.netlify.app/)  <br>
 🔗 [Digital Connections](https://connecting-ideas-gallery.netlify.app/) <br>
 🛍️ [Art of Possibility](https://art-of-possibility.netlify.app/)
+
 
 A collection of the work, ideas, and experiments
 
