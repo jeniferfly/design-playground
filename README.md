@@ -132,9 +132,8 @@ Finished work and case studies
 🌀 [Creative Adaptation System](https://repurpose-with-purpose.netlify.app/) <br>
 🍿 [Cinematic First Impressions](https://cinematic-first-impression.netlify.app/)  <br>
 🔗 [Digital Connections](https://connecting-ideas-gallery.netlify.app/) <br>
-🛍️ [Art of Possibility](https://art-of-possibility.netlify.app/) <br>
-📚 [Manger Book Club](https://manager-book-club.netlify.app/) 
-
+📚 [Manger Book Club](https://manager-book-club.netlify.app/) <br>
+🛍️ [Art of Possibility](https://art-of-possibility.netlify.app/) 
 
 A collection of the work, ideas, and experiments
 
