@@ -131,6 +131,7 @@ Finished work and case studies
 🌊 [Work in Sync System](https://work-in-sync.netlify.app/) <br>
 🌀 [Creative Adaptation System](https://repurpose-with-purpose.netlify.app/) <br>
 🍿 [Cinematic First Impressions](https://cinematic-first-impression.netlify.app/)  <br>
+📚 [New Manger Book Club](https://manager-book-club.netlify.app/) <br>
 🔗 [Digital Connections](https://connecting-ideas-gallery.netlify.app/) <br>
 🛍️ [Art of Possibility](https://art-of-possibility.netlify.app/)
 
