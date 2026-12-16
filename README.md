@@ -65,7 +65,18 @@ AI-assisted creative development.
 
 **Status:** Phase 2 — Playable Prototype Development
 
-🎮 [Explore ECHO / SHIFT](./experiments/echo-shift/) <br>
+🎮 [Explore ECHO / SHIFT](./experiments/echo-shift/) 
+
+---
+
+### AI-Powered Lifestyle & Home Advertising — Creative Experiment
+
+*The place. The space. The people.*
+
+An independent creative study exploring human-led art direction, generative AI, and performance-oriented advertising across real estate, home furnishings, and lifestyle marketing.
+
+**Status:** Complete & Published
+
 🪴 [Lifestyle & Home Advertising](https://ai-lifestyle-gallery.netlify.app/) 
 
 ---
