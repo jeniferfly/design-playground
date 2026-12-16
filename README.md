@@ -136,7 +136,6 @@ Finished work and case studies
 📚 [Manger Book Club](https://manager-book-club.netlify.app/) <br>
 🛍️ [Art of Possibility](https://art-of-possibility.netlify.app/) 
 
-
 A collection of the work, ideas, and experiments
 
 ---
