@@ -65,7 +65,8 @@ AI-assisted creative development.
 
 **Status:** Phase 2 — Playable Prototype Development
 
-🎮 [Explore ECHO / SHIFT](./experiments/echo-shift/)
+🎮 [Explore ECHO / SHIFT](./experiments/echo-shift/) <br>
+🪴 [Lifestyle & Home Advertising](https://ai-lifestyle-gallery.netlify.app/) 
 
 ---
 
@@ -131,7 +132,6 @@ Finished work and case studies
 🌊 [Work in Sync System](https://work-in-sync.netlify.app/) <br>
 🌀 [Creative Adaptation System](https://repurpose-with-purpose.netlify.app/) <br>
 🍿 [Cinematic First Impressions](https://cinematic-first-impression.netlify.app/) <br>
-🪴 [Lifestyle & Home Advertising](https://ai-lifestyle-gallery.netlify.app/) <br>
 🪢 [Digital Connections](https://connecting-ideas-gallery.netlify.app/) <br>
 📚 [Manger Book Club](https://manager-book-club.netlify.app/) <br>
 🛍️ [Art of Possibility](https://art-of-possibility.netlify.app/) 
