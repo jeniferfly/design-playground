@@ -87,7 +87,7 @@ An independent, passion-driven creative exploration combining human-led art dire
 
 **Status:** Complete & Published
 
-🏔️ [The Next Line](https://the-next-line.netlify.app/)
+🏔️ [Explore The Next Line](https://the-next-line.netlify.app/)
 
 ---
 
