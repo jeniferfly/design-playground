@@ -59,9 +59,7 @@ Every experiment contributes to becoming a better designer.
 
 ### ECHO / SHIFT — Cinematic Game Design & AI
 
-An original, sound-driven puzzle adventure exploring cinematic
-storytelling, atmospheric environments, player interaction, and
-AI-assisted creative development.
+An original, sound-driven puzzle adventure exploring cinematic storytelling, atmospheric environments, player interaction, and AI-assisted creative development.
 
 **Status:** Phase 2 — Playable Prototype Development
 
@@ -78,6 +76,18 @@ An independent creative study exploring human-led art direction, generative AI, 
 **Status:** Complete & Published
 
 🪴 [Lifestyle & Home Advertising](https://ai-lifestyle-gallery.netlify.app/) 
+
+---
+
+### The Next Line — Outdoor Brand & Campaign Design
+
+Find your next line.
+
+An independent, passion-driven creative exploration combining human-led art direction, AI-generated photography, brand identity, campaign design, motion graphics, and digital experiences inspired by climbing, hiking, and skiing.
+
+**Status:** Complete & Published
+
+🏔️ [The Next Line](https://the-next-line.netlify.app/)
 
 ---
 
