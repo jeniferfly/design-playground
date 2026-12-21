@@ -75,7 +75,7 @@ An independent creative study exploring human-led art direction, generative AI, 
 
 **Status:** Complete & Published
 
-🪴 [Lifestyle & Home Advertising](https://ai-lifestyle-gallery.netlify.app/) 
+🪴 [Explore Lifestyle & Home Advertising](https://ai-lifestyle-gallery.netlify.app/) 
 
 ---
 
