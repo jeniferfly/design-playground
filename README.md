@@ -173,4 +173,12 @@ A collection of the work, ideas, and experiments
 
 ---
 
+### Brand Guidelines
+🔷 [Brand Style Guide](https://personal-brand-guidelines.netlify.app/)
+
+### Website
+🌐 [Personal Website](https://jeniferszwejbka.netlify.app) 
+
+---
+
 Thanks for visiting.
