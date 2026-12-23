@@ -81,13 +81,25 @@ An independent creative study exploring human-led art direction, generative AI, 
 
 ### The Next Line — Outdoor Brand & Campaign Design
 
-Find your next line.
+*Find your next line.*
 
 An independent, passion-driven creative exploration combining human-led art direction, AI-generated photography, brand identity, campaign design, motion graphics, and digital experiences inspired by climbing, hiking, and skiing.
 
 **Status:** Complete & Published
 
 🏔️ [Explore The Next Line](https://the-next-line.netlify.app/)
+
+---
+
+### A Happy Little Mistake — AI Video Storytelling & Creative Evaluation
+
+*AI video storytelling*
+
+An independent cinematic short exploring human-led art direction, generative AI video production, prompt refinement, narrative storytelling, and professional editorial evaluation.
+
+**Status:** Complete & Published
+
+🎬 [Explore A Happy Little Mistake](https://happy-little-mistake.netlify.app/)
 
 ---
 
