@@ -103,6 +103,18 @@ An independent cinematic short exploring human-led art direction, generative AI 
 
 ---
 
+### PlayStation Play the World — Where It All Began
+
+*A love of design, in print.*
+
+A personal design retrospective celebrating some of my earliest graphic design work at Sony Computer Entertainment America. Reimagined for the web, this project preserves the original recruitment campaigns, artwork and visual storytelling that helped inspire my passion for design.
+
+**Status:** Complete & Published
+
+🕹️ [Explore Where It All Began](https://recruitment-flyers.netlify.app/)
+
+---
+
 # Process
 
 Most ideas follow this path:
