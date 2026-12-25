@@ -93,7 +93,7 @@ An independent, passion-driven creative exploration combining human-led art dire
 
 ### A Happy Little Mistake — AI Video Storytelling & Creative Evaluation
 
-*AI video storytelling*
+*AI video storytelling.*
 
 An independent cinematic short exploring human-led art direction, generative AI video production, prompt refinement, narrative storytelling, and professional editorial evaluation.
 
