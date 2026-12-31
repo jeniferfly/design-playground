@@ -21,8 +21,10 @@ Projects may include:
 - UI concepts
 - HTML & CSS experiments
 - JavaScript interactions
-- AI-assisted design workflows
 - Accessibility studies
+- AI-assisted design workflows
+- Vibe Coding
+- Rapid Prototyping
 - Motion design
 - Design systems
 - Component ideas
@@ -115,6 +117,18 @@ A personal design retrospective celebrating some of my earliest graphic design w
 
 ---
 
+### From Concept to Code - Creative Technology & Design
+
+*Reimagining digital experiences through design.*
+
+An independent creative technology project exploring vibe coding, AI-assisted development, design systems, and the modernization of legacy digital experiences through human-led design, rapid prototyping, and iterative refinement.
+
+**Status:** Complete & Published
+
+🛠️ [Explore From Concept to Code](https://concept-to-code.netlify.app/)
+
+---
+
 # Process
 
 Most ideas follow this path:
@@ -175,7 +189,6 @@ Finished work and case studies
 🧬 [Creative Studio](https://creative-studio-gallery.netlify.app/) <br>
 🚀 [Level Up System](https://discord-level-up.netlify.app/) <br>
 🌊 [Work in Sync System](https://work-in-sync.netlify.app/) <br> 
-🛠️ [From Concept to Code](https://concept-to-code.netlify.app/) <br> 
 🌀 [Creative Adaptation System](https://repurpose-with-purpose.netlify.app/) <br>
 🍿 [Cinematic First Impressions](https://cinematic-first-impression.netlify.app/) <br> 
 🪢 [Digital Connections](https://connecting-ideas-gallery.netlify.app/) <br>
