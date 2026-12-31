@@ -2,7 +2,7 @@
 
 > Explore boldly. Learn continuously. Build intentionally.
 
-A creative sandbox for exploring UI, design systems, AI workflows, front-end development, and interactive experiences.
+A creative sandbox for exploring UI, design systems, AI workflows, vibe coding, rapid prototyping, front-end development, and interactive experiences.
 
 It exists as a place to experiment with new ideas, test interactions, explore technologies, and refine design thinking before ideas become production work.
 
